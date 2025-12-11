@@ -45,14 +45,16 @@ button {
     z-index: 50;
     background: radial-gradient(circle at top left, #1e293b 0, #020617 45%, #020617 100%);
     border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+    padding-block: 4px;
 }
 
 .header-inner {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    height: 72px;
+    height: 84px;
 }
+
 
 /* Esquerda: logo + nome */
 .header-left {
@@ -62,8 +64,8 @@ button {
 }
 
 .brand-logo {
-    width: 44px;
-    height: 44px;
+    width: 40px;
+    height: 40px;
     border-radius: 16px;
     background: linear-gradient(135deg, #22c7c2, #4f46e5, #a855f7);
     display: flex;
@@ -162,8 +164,8 @@ button {
 }
 
 .lang-dot {
-    width: 32px;
-    height: 32px;
+    width: 40px;
+    height: 40px;
     border-radius: 999px;
     display: inline-flex;
     align-items: center;
@@ -173,10 +175,10 @@ button {
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: #e5e7eb;
-    background: radial-gradient(circle at 30% 0, #0f172a 0, #020617 75%);
-    border: 1px solid rgba(148, 163, 184, 0.6);
-    box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.8);
-    padding-inline: 10px;
+    background: radial-gradient(circle at 30% 0, #020617 0, #020617 75%);
+    border: 2px solid rgba(148, 163, 184, 0.7);
+    box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.9);
+    padding: 0;
     transition:
         box-shadow 160ms ease-out,
         border-color 160ms ease-out,
@@ -201,10 +203,11 @@ button {
 }
 
 .lang-dot img {
-    width: 18px;
-    height: 18px;
+    width: 25px;
+    height: 25px;
     border-radius: 50%;
     object-fit: cover;
+    pointer-events: none;
 }
 
 .menu-toggle {
