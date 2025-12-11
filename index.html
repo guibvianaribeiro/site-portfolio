@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Portfólio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div>
+                <span id="logo">V</span>
+            </div>
+            <div>
+                <button type="button" data-lang-switch="pt">PT</button>
+                <button type="button" data-lang-switch="en">EN</button>
+            </div>
+            <ul>
+                <li><a href="#home" data-i18n="nav_home"></a></li>
+                <li><a href="#sobre" data-i18n="nav_about"></a></li>
+                <li><a href="#skills" data-i18n="nav_skills"></a></li>
+                <li><a href="#projetos" data-i18n="nav_projects"></a></li>
+                <li><a href="#contato" data-i18n="nav_contact"></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1 data-i18n="home_title"></h1>
+            <p data-i18n="home_subtitle"></p>
+        </section>
+
+        <section id="sobre">
+            <h2 data-i18n="about_title"></h2>
+            <p data-i18n="about_text"></p>
+        </section>
+
+        <section id="skills">
+            <h2 data-i18n="skills_title"></h2>
+            <p data-i18n="skills_text"></p>
+        </section>
+
+        <section id="projetos">
+            <h2 data-i18n="projects_title"></h2>
+            <p data-i18n="projects_text"></p>
+        </section>
+
+        <section id="contato">
+            <h2 data-i18n="contact_title"></h2>
+            <p data-i18n="contact_text"></p>
+            <form>
+                <div>
+                    <label for="nome" data-i18n="contact_name_label"></label>
+                    <input id="nome" name="nome" type="text" />
+                </div>
+
+                <div>
+                    <label for="email" data-i18n="contact_email_label"></label>
+                    <input id="email" name="email" type="email" />
+                </div>
+
+                <div>
+                    <label for="mensagem" data-i18n="contact_message_label"></label>
+                    <textarea id="mensagem" name="mensagem"></textarea>
+                </div>
+
+                <button type="submit" data-i18n="contact_submit"></button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p data-i18n="footer_text"></p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
